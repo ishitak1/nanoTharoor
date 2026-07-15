@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+*.egg-info/
+.env

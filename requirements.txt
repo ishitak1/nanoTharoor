@@ -1,0 +1,12 @@
+torch>=2.1.0
+transformers>=4.45.0
+peft>=0.12.0
+accelerate>=0.34.0
+datasets
+numpy
+matplotlib
+scipy
+openai
+gradio>=4.44.0
+spaces
+huggingface_hub
